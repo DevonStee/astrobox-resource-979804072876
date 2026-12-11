@@ -112,6 +112,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "ATTITUDE HORIZON",
+        "description": "ATTITUDE HORIZON — attitude indicator face, aviation instrument\n\nA mechanical attitude indicator, \nwith the pitch scale used for minutes. Move your wrist and you'll see the horizon turn with it, \nOn screen-on a warning flag appears. This is the battery display animation, and it took 2 days to make.\n\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好\nPaid face resources will be updated later through the Afdian platform built into AstroBox"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
